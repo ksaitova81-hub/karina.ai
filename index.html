@@ -11,6 +11,26 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="karina_site/style.css">
+
+  <style>
+    .gallery-grid {
+      display: grid !important;
+      grid-template-columns: repeat(4, 1fr) !important;
+      gap: 20px !important;
+    }
+    @media (max-width: 1024px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 16px !important;
+      }
+    }
+    @media (max-width: 600px) {
+      .gallery-grid {
+        grid-template-columns: 1fr !important;
+        gap: 16px !important;
+      }
+    }
+  </style>
 </head>
 <body>
 
@@ -794,7 +814,6 @@
       <!-- Сетка фотографий -->
       <div class="gallery-grid">
 
-        <!-- 0. Новогодний календарь на 2027 год -->
         <div class="gallery-card" data-category="calendar">
           <div class="gallery-img-wrap">
             <span class="gallery-tag" style="background: #1B4D3E; color: #ECC574;">🎄 Новинка 2027</span>
@@ -807,6 +826,7 @@
         </div>
 
         <!-- 1. Модульная галерея на стене над диваном -->
+
         <div class="gallery-card" data-category="halfface">
           <div class="gallery-img-wrap">
             <span class="gallery-tag">Флагманский хит</span>
@@ -819,18 +839,7 @@
         </div>
 
         <!-- 2. Герой Александр Рябцев с дронами -->
-        <div class="gallery-card" data-category="hero">
-          <div class="gallery-img-wrap">
-            <span class="gallery-tag">Патриотический</span>
-            <img src="karina_site/images/hero_drone_sky.jpg" alt="Портрет с дронами в небе" class="gallery-img">
-          </div>
-          <div class="gallery-info">
-            <h4>Мемориал с дронами в небе</h4>
-            <p>Парадная форма, тактическое снаряжение и памятная подпись</p>
-          </div>
-        </div>
 
-        <!-- 4. Портрет героя в тактической флисовой куртке -->
         <div class="gallery-card" data-category="hero">
           <div class="gallery-img-wrap">
             <span class="gallery-tag">С флагом на кепке</span>
@@ -843,6 +852,7 @@
         </div>
 
         <!-- 4.1. Герой с Орденом Мужества в кепке -->
+
         <div class="gallery-card" data-category="hero">
           <div class="gallery-img-wrap">
             <span class="gallery-tag">Орден Мужества</span>
@@ -855,30 +865,7 @@
         </div>
 
         <!-- 4.2. Герой в парадном кителе -->
-        <div class="gallery-card" data-category="hero">
-          <div class="gallery-img-wrap">
-            <span class="gallery-tag">Государственная награда</span>
-            <img src="karina_site/images/hero_bald_order_courage.jpg" alt="Портрет защитника с орденом" class="gallery-img">
-          </div>
-          <div class="gallery-info">
-            <h4>Парадный портрет защитника</h4>
-            <p>Строгий тёмный фон, Орден Мужества и точное портретное сходство</p>
-          </div>
-        </div>
 
-        <!-- 5. Готовый напечатанный холст с отзывом -->
-        <div class="gallery-card" data-category="family">
-          <div class="gallery-img-wrap">
-            <span class="gallery-tag">Напечатанный холст</span>
-            <img src="karina_site/images/client_review_canvas.jpg" alt="Отзыв клиента на готовом холсте" class="gallery-img">
-          </div>
-          <div class="gallery-info">
-            <h4>Реальный холст с отзывом заказчицы</h4>
-            <p>«Карина, это шедевр 🥹🥰😍 спасибо тебе огромное ❤️❤️❤️»</p>
-          </div>
-        </div>
-
-        <!-- 6. Портрет поколений со студийным светом -->
         <div class="gallery-card" data-category="family">
           <div class="gallery-img-wrap">
             <span class="gallery-tag">Портрет поколений</span>
@@ -891,6 +878,7 @@
         </div>
 
         <!-- 7. Семейный портрет на диване -->
+
         <div class="gallery-card" data-category="family">
           <div class="gallery-img-wrap">
             <span class="gallery-tag">Семейный диван</span>
@@ -903,18 +891,7 @@
         </div>
 
         <!-- 8. Модуль лица: Питомец -->
-        <div class="gallery-card" data-category="halfface">
-          <div class="gallery-img-wrap">
-            <span class="gallery-tag">Ч/Б половинки</span>
-            <img src="karina_site/images/halfface_cat.jpg" alt="Портрет кота" class="gallery-img">
-          </div>
-          <div class="gallery-info">
-            <h4>Арт-портрет домашнего любимца</h4>
-            <p>Полноценный участник семейной модульной галереи над диваном</p>
-          </div>
-        </div>
 
-        <!-- 9. Траурный портрет памяти -->
         <div class="gallery-card" data-category="mourning">
           <div class="gallery-img-wrap">
             <span class="gallery-tag">Портрет памяти</span>
@@ -927,6 +904,7 @@
         </div>
 
         <!-- 10. Деловой портрет / документы -->
+
         <div class="gallery-card" data-category="docs">
           <div class="gallery-img-wrap">
             <span class="gallery-tag">100% реализм</span>
@@ -943,6 +921,10 @@
   </section>
 
   <!-- Секция «Как заказать» и Требования к фотографиям -->
+      </div>
+    </div>
+  </section>
+
   <section id="how-it-works" class="section">
     <div class="container">
       <div class="section-header">
