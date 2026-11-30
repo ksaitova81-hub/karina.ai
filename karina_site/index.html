@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портретная мастерская Карины — 100% Реалистичные портреты без искажений</title>
+  
+  <!-- Google Fonts: Cormorant Garamond & Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Падающий новогодний снегопад -->
+  <canvas id="snowCanvas" class="snow-canvas" aria-hidden="true"></canvas>
+
+  <!-- Верхняя лента объявления: Новогоднее поздравление и акцент 2027 -->
+  <div class="top-announcement">
+    <span>🎄 С Новым 2027 Годом! Индивидуальные праздничные настенные календари с вашим фото, семейные портреты и портреты героев • Оплата строго после согласования • @sakar1na ❄️</span>
+  </div>
+
+  <!-- Шапка сайта (Header) -->
+  <header class="header">
+    <div class="header-container container">
+      <a href="#" class="brand">
+        <div class="brand-monogram">К</div>
+        <div class="brand-text">
+          <h1>Мастерская Карины</h1>
+          <p>Портреты • Традиции • Память</p>
+        </div>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="#services" class="nav-link" style="color: #1B4D3E; font-weight: 700;">🎄 Календарь 2027</a>
+        <a href="#flagship" class="nav-link" style="color: var(--color-burgundy); font-weight: 700;">★ Ч/Б Половинки</a>
+        <a href="#hero-gallery" class="nav-link" style="color: var(--color-burgundy-deep); font-weight: 700;">🎖️ Портреты героев</a>
+        <a href="#generations" class="nav-link">Портрет поколений</a>
+        <a href="#services" class="nav-link">Услуги и цены</a>
+        <a href="#calculator" class="nav-link">Калькулятор</a>
+        <a href="#docs-section" class="nav-link">Фото на документы</a>
+        <a href="#gallery" class="nav-link">Галерея</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#calculator" class="btn btn-gold"><span class="btn-text-desktop">Рассчитать стоимость</span><span class="btn-text-mobile">Рассчитать</span></a>
+      </div>
+    </div>
+    <!-- Праздничная новогодняя гирлянда -->
+    <div class="holiday-garland"></div>
+  </header>
+
+  <!-- Главный экран (Hero Section) -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-tag">
+          <span class="seal-badge" style="border-color: #ECC574;">
+            <span class="seal-icon">✦</span> Моя фишка: 100% реалистичность без кукольного пластика ❄️
+          </span>
+        </div>
+
+        <h1 class="hero-title">
+          Оживляем воспоминания и создаём портреты, 
+          <span class="accent">идентичные реальной внешности</span>
+        </h1>
+
+        <p class="hero-desc">
+          Флагманские модульные галереи «Половинки лиц», праздничные настенные календари на 2027 год, объединение поколений семьи на общем диване, торжественные портреты героев и фото на документы. Точное сохранение взгляда, пропорций и черт каждого человека.
+        </p>
+
+        <div class="hero-trust-bar">
+          <div class="trust-item">
+            <span class="trust-icon">🛡️</span>
+            <div class="trust-text">
+              Оплата после согласования<br><small style="color: #6B5558; font-weight: 400;">Никакой предоплаты — платите, когда всё понравится</small>
+            </div>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon">✨</span>
+            <div class="trust-text">
+              Без искажений и пластика<br><small style="color: #6B5558; font-weight: 400;">Живые глаза, естественная кожа и мимика</small>
+            </div>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon">🖼️</span>
+            <div class="trust-text">
+              Готово для печати на холсте<br><small style="color: #6B5558; font-weight: 400;">Высокое полиграфическое разрешение</small>
+            </div>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon">⏱️</span>
+            <div class="trust-text">
+              Срок от 24 до 48 часов<br><small style="color: #6B5558; font-weight: 400;">Быстрое изготовление и учёт всех правок</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-buttons">
+          <a href="#services" class="btn btn-gold" style="background: linear-gradient(135deg, #1B4D3E 0%, #2E6F40 100%); color: #ECC574; border-color: #ECC574;">🎄 Календарь на 2027 год</a>
+          <a href="#flagship" class="btn btn-gold">Смотреть Ч/Б половинки (Хит)</a>
+          <a href="#calculator" class="btn btn-primary">Рассчитать стоимость</a>
+        </div>
+      </div>
+
+      <!-- Изображение на главном экране -->
+      <div class="hero-image-wrapper">
+        <div class="hero-card-showcase vintage-frame">
+          <div class="vintage-frame-inner" style="padding: 10px;">
+            <img src="images/client_review_canvas.jpg" alt="Готовый напечатанный холст с отзывом" class="hero-img">
+            <div class="hero-badge-overlay">
+              <div style="font-size: 2rem;">💖</div>
+              <div class="hero-badge-text">
+                <p>Реальный отзыв заказчицы</p>
+                <p>«Карина, это шедевр! Спасибо тебе»</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Лента гарантии: Оплата строго после согласования -->
+  <div class="guarantee-ribbon">
+    <div class="container ribbon-content">
+      <div class="ribbon-text">
+        <h3>Главное правило мастерской: Оплата строго после согласования!</h3>
+        <p>Я ценю ваше спокойствие. Сначала я создаю портрет и отправляю вам вариант с водяным знаком. Мы вносим правки, и только когда вы полностью утвердили работу — вы оплачиваете и получаете чистый оригинал высшего разрешения для печати.</p>
+      </div>
+      <div class="ribbon-steps">
+        <div class="r-step">
+          <span class="r-step-num">1</span>
+          <span>Эскиз с водяным знаком</span>
+        </div>
+        <div class="r-step">
+          <span class="r-step-num">2</span>
+          <span>Учёт всех правок</span>
+        </div>
+        <div class="r-step">
+          <span class="r-step-num">3</span>
+          <span>Оплата и чистый оригинал</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       ФЛАГМАНСКИЙ ПРОДУКТ: Ч/Б ПОЛОВИНКИ ЛИЦ (МОДУЛЬНАЯ ИНТЕРЬЕРНАЯ ГАЛЕРЕЯ)
+       ========================================================================== -->
+  <section id="flagship" class="section">
+    <div class="container">
+      <div class="flagship-box">
+        <div class="flagship-badge">★ Наш флагманский продукт • Самый популярный заказ ★</div>
+        
+        <div class="section-header" style="margin-top: 15px; margin-bottom: 25px;">
+          <h2 class="section-title">Модульная галерея «Ч/Б половинки лиц»</h2>
+          <div class="ornament-divider">
+            <span class="ornament-symbol">❄️ ✦ 🎄 2027 🎄 ✦ ❄️</span>
+          </div>
+          <p class="section-desc">
+            Изящная серия минималистичных портретов в едином чёрно-белом стиле: мама, папа, дети и даже домашние любимцы. Создаётся ощущение дорогой современной арт-выставки прямо у вас дома.
+          </p>
+        </div>
+
+        <div class="flagship-grid">
+          <!-- Слева: Реальное фото готовой экспозиции на стене над диваном -->
+          <div class="flagship-wall-view">
+            <img src="images/halfface_interior_gallery.jpg" alt="Итоговый результат на стене над диваном" class="flagship-wall-img">
+            <p class="wall-caption">Итоговый результат в квартире заказчика: 5 стильных постеров в тонких рамах над диваном</p>
+          </div>
+
+          <!-- Справа: Описание, мини-карточки и заказ -->
+          <div>
+            <h3 style="font-size: 1.8rem; margin-bottom: 12px; color: var(--color-burgundy-deep);">Как это выглядит по отдельности:</h3>
+            <p style="font-size: 0.95rem; color: var(--color-text-muted); line-height: 1.6; margin-bottom: 16px;">
+              Каждому члену семьи создаётся индивидуальный портрет половины лица в высоком разрешении. Лица выравниваются по единой линии глаз и масштабу, чтобы на стене они смотрелись как цельный арт-ансамбль.
+            </p>
+
+            <div class="halfface-mini-row">
+              <div class="halfface-mini-card">
+                <img src="images/halfface_woman.jpg" alt="Мама">
+                <span>Мама</span>
+              </div>
+              <div class="halfface-mini-card">
+                <img src="images/halfface_man.jpg" alt="Папа">
+                <span>Папа</span>
+              </div>
+              <div class="halfface-mini-card">
+                <img src="images/halfface_girl.jpg" alt="Дочка">
+                <span>Дочка</span>
+              </div>
+              <div class="halfface-mini-card">
+                <img src="images/halfface_boy.jpg" alt="Сын">
+                <span>Сын</span>
+              </div>
+              <div class="halfface-mini-card">
+                <img src="images/halfface_cat.jpg" alt="Любимый кот">
+                <span>Питомец</span>
+              </div>
+            </div>
+
+            <div class="card-price-box" style="margin-top: 24px; margin-bottom: 16px;">
+              <span class="card-price">300 ₽</span>
+              <span class="card-price-unit">/ за одного человека или питомца (1 правка включена)</span>
+            </div>
+
+            <p style="font-size: 0.88rem; color: #553334; margin-bottom: 20px;">
+              Например, полная галерея на 5 картин (семья + питомец) — всего <strong>1 500 ₽</strong>!
+            </p>
+
+            <a href="#calculator" class="btn btn-gold" onclick="setCalculatorService('family')">Рассчитать галерею для вашей семьи</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ПОРТРЕТ ПОКОЛЕНИЙ: ОБЪЕДИНЕНИЕ СЕМЬИ + ГОТОВЫЙ ХОЛСТ
+       ========================================================================== -->
+  <section id="generations" class="section section-bg-parchment">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Семейная реликвия</span>
+        <h2 class="section-title">«Портрет поколений»: объединение семьи</h2>
+        <div class="ornament-divider">
+          <span class="ornament-symbol">❄️ ✦ 🎄 2027 🎄 ✦ ❄️</span>
+        </div>
+        <p class="section-desc">
+          Часто у нас нет возможности собрать бабушек, мам и детей в одной фотостудии. Я беру ваши отдельные фотографии и бережно соединяю родных людей на одном общем снимке.
+        </p>
+      </div>
+
+      <div class="generations-box">
+        <div class="gen-flow-grid">
+          
+          <!-- Левая колонка: Исходные фото членов семьи -->
+          <div>
+            <h4 style="font-size: 1.25rem; color: var(--color-burgundy-deep); margin-bottom: 8px;">1. Ваши исходные фотографии:</h4>
+            <p style="font-size: 0.85rem; color: var(--color-text-muted); margin-bottom: 12px;">Снимки из разных городов, сделанные на телефон в разное время:</p>
+            
+            <div class="gen-sources-grid">
+              <div class="gen-source-card">
+                <img src="images/family_source_grandma.jpg" alt="Бабушка">
+                <span>Бабушка</span>
+              </div>
+              <div class="gen-source-card">
+                <img src="images/family_source_aunt.jpg" alt="Старшая дочь">
+                <span>Мама</span>
+              </div>
+              <div class="gen-source-card">
+                <img src="images/family_source_mom.jpg" alt="Дочь">
+                <span>Дочь</span>
+              </div>
+              <div class="gen-source-card">
+                <img src="images/family_source_child.jpg" alt="Внучка">
+                <span>Внучка</span>
+              </div>
+            </div>
+
+            <div style="margin-top: 20px; padding: 14px; background: var(--color-cream); border-left: 3px solid var(--color-gold); font-size: 0.86rem; color: var(--color-text-main);">
+              <strong>Мастерство объединения:</strong> выравнивается освещение, угол падения света, фактура одежды и пропорции, чтобы снимок смотрелся абсолютно естественно — как живая совместная съёмка.
+            </div>
+          </div>
+
+          <!-- Правая колонка: Итоговый снимок + Холст в интерьере -->
+          <div>
+            <h4 style="font-size: 1.25rem; color: var(--color-burgundy-deep); margin-bottom: 8px;">2. Результат объединения:</h4>
+            <div style="border: 1px solid var(--color-gold); border-radius: 4px; overflow: hidden; box-shadow: var(--shadow-medium);">
+              <img src="images/family_sofa_final.jpg" alt="Итоговый семейный портрет 5 человек на диване" style="width: 100%; display: block;">
+            </div>
+            <p style="font-size: 0.82rem; text-align: center; color: var(--color-gold-dark); margin-top: 8px; font-weight: 600;">
+              Итог: 4 поколения семьи вместе на уютном диване с букетом роз (300 ₽ за человека)
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       СЕКЦИЯ ПРАЙС-ЛИСТА (КАРТОЧКИ УСЛУГ)
+       ========================================================================== -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Честные и открытые цены</span>
+        <h2 class="section-title">Прайс-лист всех услуг</h2>
+        <div class="ornament-divider">
+          <span class="ornament-symbol">❄️ ✦ 🎄 2027 🎄 ✦ ❄️</span>
+        </div>
+        <p class="section-desc">
+          Оплата строго после того, как вы увидите эскиз и согласуете результат!
+        </p>
+      </div>
+
+      <div class="pricing-grid">
+
+        <!-- Карточка 1: Ч/Б половинки лиц (Флагманский хит) -->
+        <div class="price-card featured">
+          <span class="card-ribbon-tag">★ Хит заказов ★</span>
+          <div class="card-img-holder">
+            <img src="images/halfface_interior_gallery.jpg" alt="Ч/Б половинки лиц на стене в интерьере" class="card-img">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Ч/Б половинки лиц</h3>
+            <div class="card-price-box">
+              <span class="card-price">300 ₽</span>
+              <span class="card-price-unit">/ за 1 человека или питомца</span>
+            </div>
+            <ul class="card-features">
+              <li><span class="card-check">✔</span> <strong>Наш флагманский продукт</strong> — самый популярный заказ мастерской</li>
+              <li><span class="card-check">✔</span> Стильная монохромная арт-галерея для рамок над диваном или кроватью</li>
+              <li><span class="card-check">✔</span> Выравнивание по единой линии глаз и масштабу</li>
+              <li><span class="card-check">✔</span> Мама, папа, дети, бабушки и даже любимые домашние питомцы</li>
+              <li><span class="card-check">✔</span> Включена 1 общая правка эскиза перед утверждением</li>
+            </ul>
+            <a href="#calculator" class="btn btn-gold" onclick="setCalculatorService('halfface')">Рассчитать половинки</a>
+          </div>
+        </div>
+
+        <!-- Карточка 2: Новогодний календарь на 2027 год -->
+        <div class="price-card featured holiday-card-highlight">
+          <span class="card-ribbon-tag" style="background: linear-gradient(135deg, #1B4D3E 0%, #2E6F40 100%); color: #ECC574; border-color: #ECC574;">🎄 Хит 2027 года</span>
+          <div class="card-img-holder" style="background: #11261B;">
+            <img src="images/calendar_2027.jpg" alt="Новогодний настенный календарь 2027 с фото" class="card-img" style="object-position: top center;">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Календарь на 2027 год</h3>
+            <div class="card-price-box" style="border-left-color: #2E6F40; background: #EEF6F0;">
+              <span class="card-price" style="color: #1B4D3E;">400 ₽</span>
+              <span class="card-price-unit">/ готовый настенный календарь</span>
+            </div>
+            <ul class="card-features">
+              <li><span class="card-check" style="color: #2E6F40;">✔</span> <strong>Трогательный подарок под ёлку</strong> для родных, бабушек и дедушек</li>
+              <li><span class="card-check" style="color: #2E6F40;">✔</span> Праздничный новогодний образ вашего ребёнка, семьи или питомца</li>
+              <li><span class="card-check" style="color: #2E6F40;">✔</span> Полная календарная сетка на все 12 месяцев 2027 года</li>
+              <li><span class="card-check" style="color: #2E6F40;">✔</span> Сказочная новогодняя ёлка, огоньки гирлянд, тёплый уютный свет</li>
+              <li><span class="card-check" style="color: #2E6F40;">✔</span> Высокое полиграфическое разрешение для печати А4, А3 или А2</li>
+            </ul>
+            <a href="#calculator" class="btn btn-gold" style="background: linear-gradient(135deg, #1B4D3E 0%, #2E6F40 100%); color: #ECC574; border-color: #ECC574;" onclick="setCalculatorService('calendar')">Заказать календарь 2027</a>
+          </div>
+        </div>
+
+        <!-- Карточка 3: Семейный портрет («Портрет поколений») -->
+        <div class="price-card">
+          <span class="card-ribbon-tag">Семейная реликвия</span>
+          <div class="card-img-holder">
+            <img src="images/family_sofa_final.jpg" alt="Семейный портрет поколений на общем диване" class="card-img">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Семейный портрет</h3>
+            <div class="card-price-box">
+              <span class="card-price">300 ₽</span>
+              <span class="card-price-unit">/ за 1 человека</span>
+            </div>
+            <ul class="card-features">
+              <li><span class="card-check">✔</span> <strong>«Портрет поколений»:</strong> соединяем родных с разных фото на общем диване</li>
+              <li><span class="card-check">✔</span> Силуэтные профили семьи в ряд на черном фоне (стиль Low-Key)</li>
+              <li><span class="card-check">✔</span> Единый угол освещения, гармоничные цвета и естественные пропорции</li>
+              <li><span class="card-check">✔</span> Включена 1 общая правка эскиза перед финалом</li>
+              <li><span class="card-check">✔</span> Бесценная память сквозь расстояния и города</li>
+            </ul>
+            <a href="#calculator" class="btn btn-primary" onclick="setCalculatorService('family')">Рассчитать для семьи</a>
+          </div>
+        </div>
+
+        <!-- Карточка 4: Портрет героя (Полевой образ) -->
+        <div class="price-card featured">
+          <span class="card-ribbon-tag" style="background: var(--color-burgundy); color: var(--color-gold-bright);">Полевой образ</span>
+          <div class="card-img-holder">
+            <img src="images/hero_tactical_fleece.jpg" alt="Портрет Героя в полевом тактическом образе" class="card-img">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Портрет героя</h3>
+            <div class="card-price-box">
+              <span class="card-price">700 ₽</span>
+              <span class="card-price-unit">/ за портрет</span>
+            </div>
+            <ul class="card-features">
+              <li><span class="card-check">✔</span> <strong>Полевой и парадный образ:</strong> в тактической куртке, с жетоном, шевронами или флагом</li>
+              <li><span class="card-check">✔</span> Личные подписи, позывные и шевроны на форме</li>
+              <li><span class="card-check">✔</span> Добавление или замена наград, медалей, Ордена Мужества</li>
+              <li><span class="card-check">✔</span> Превращение любого полевого селфи в достойный портрет</li>
+              <li><span class="card-check">✔</span> Достойная, строгая и вечная память для семьи</li>
+            </ul>
+            <a href="#calculator" class="btn btn-gold" onclick="setCalculatorService('hero')">Заказать портрет героя</a>
+          </div>
+        </div>
+
+        <!-- Карточка 5: Траурный портрет -->
+        <div class="price-card">
+          <span class="card-ribbon-tag" style="background: #380C14; color: #ECC574;">Безлимит правок</span>
+          <div class="card-img-holder">
+            <img src="images/mourning_portrait_ribbon.jpg" alt="Траурное фото" class="card-img">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Траурный портрет (Память)</h3>
+            <div class="card-price-box">
+              <span class="card-price">700 ₽</span>
+              <span class="card-price-unit">/ портрет памяти</span>
+            </div>
+            <ul class="card-features">
+              <li><span class="card-check">✔</span> <strong>Количество правок не ограничено</strong> — работаем до идеала</li>
+              <li><span class="card-check">✔</span> Смена фона, одежды (строгий костюм, платье, форма)</li>
+              <li><span class="card-check">✔</span> Коррекция прически, макияжа, освещения и позы</li>
+              <li><span class="card-check">✔</span> Траурная лента, теплый свет памяти, устранение дефектов</li>
+              <li><span class="card-check">✔</span> Максимально деликатный и бережный подход</li>
+            </ul>
+            <a href="#calculator" class="btn btn-outline" onclick="setCalculatorService('mourning')">Заказать портрет памяти</a>
+          </div>
+        </div>
+
+        <!-- Карточка 6: Фото на документы -->
+        <div class="price-card">
+          <span class="card-ribbon-tag">100% Сходство</span>
+          <div class="card-img-holder">
+            <img src="images/doc_final_studio.jpg" alt="Фото на документы" class="card-img">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Фото на документы</h3>
+            <div class="card-price-box">
+              <span class="card-price">200 ₽</span>
+              <span class="card-price-unit">/ за готовый снимок</span>
+            </div>
+            <ul class="card-features">
+              <li><span class="card-check">✔</span> <strong>Без кукольного пластика</strong> — 100% узнаваемое лицо</li>
+              <li><span class="card-check">✔</span> Из обычного домашнего селфи на смартфон</li>
+              <li><span class="card-check">✔</span> Чистый однотонный белый или серый студийный фон</li>
+              <li><span class="card-check">✔</span> Замена одежды на деловую рубашку, блузку или костюм</li>
+              <li><span class="card-check">✔</span> Готово для печати на паспорт, резюме и пропуска</li>
+            </ul>
+            <a href="#calculator" class="btn btn-outline" onclick="setCalculatorService('docs')">Заказать фото за 200 ₽</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       СПЕЦИАЛЬНЫЙ БЛОК: ГАЛЕРЕЯ ПОРТРЕТОВ ГЕРОЕВ (РАЗНЫЕ ФОРМАТЫ)
+       ========================================================================== -->
+  <section id="hero-gallery" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Патриотическое направление</span>
+        <h2 class="section-title">Портреты Героев: форматы и варианты исполнения</h2>
+        <div class="ornament-divider">
+          <span class="ornament-symbol">❄️ ✦ 🎄 2027 🎄 ✦ ❄️</span>
+        </div>
+        <p class="section-desc">
+          Портреты защитников могут быть совершенно разными: от торжественных парадных образов на фоне государственного флага России до боевых тактических сюжетов с дронами или строгих мемориалов с Орденом Мужества. Подбираем форму, награды и фон индивидуально под ваши пожелания.
+        </p>
+      </div>
+
+      <div class="hero-gallery-box">
+        
+        <!-- Сетка 3 ключевых стилей портретов героев -->
+        <div class="hero-gallery-grid">
+          
+          <!-- Вариант 1: С дронами в небе -->
+          <div class="hero-variant-card">
+            <div class="hero-card-img-wrap">
+              <span class="hero-badge-tag">Тактический / Небо</span>
+              <img src="images/hero_drone_sky.jpg" alt="Портрет с дронами в небе">
+            </div>
+            <div class="hero-card-desc">
+              <h4>С боевыми дронами в небе</h4>
+              <p>Защитный шлем с тактическими очками, боевая экипировка, грозовые облака и дроны</p>
+            </div>
+          </div>
+
+          <!-- Вариант 2: С Орденом Мужества -->
+          <div class="hero-variant-card">
+            <div class="hero-card-img-wrap">
+              <span class="hero-badge-tag">Орден Мужества</span>
+              <img src="images/hero_cap_order_courage.jpg" alt="Портрет с Орденом Мужества">
+            </div>
+            <div class="hero-card-desc">
+              <h4>С Орденом Мужества</h4>
+              <p>Камуфляжная кепка и форма с шевронами на фоне государственной награды и ленты</p>
+            </div>
+          </div>
+
+          <!-- Вариант 3: В полевой флисовой форме -->
+          <div class="hero-variant-card">
+            <div class="hero-card-img-wrap">
+              <span class="hero-badge-tag">Полевой образ</span>
+              <img src="images/hero_tactical_fleece.jpg" alt="Портрет в тактической флиске">
+            </div>
+            <div class="hero-card-desc">
+              <h4>В тактической флиске</h4>
+              <p>Кепка с триколором, армейский жетон, наградные планки и медали на тёмном фоне</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Блок До/После: Из фронтового любительского селфи в парадный портрет -->
+        <div class="hero-ba-container">
+          <h4 style="font-size: 1.3rem; color: var(--color-burgundy-deep); margin-bottom: 6px; text-align: center;">
+            Пример «До и После»: Превращение полевого фото в парадный портрет
+          </h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-muted); text-align: center; margin-bottom: 22px;">
+            Даже если у вас есть только нечёткое фото с телефона из зоны СВО или полевых условий — мы воссоздадим парадный образ с сохранением 100% портретного сходства
+          </p>
+
+          <div class="before-after-box" style="max-width: 680px; margin: 0 auto;">
+            <div class="ba-item">
+              <span class="ba-badge">1. Исходник: фото из окопа / блиндажа</span>
+              <img src="images/hero_source_field_radio.jpg" alt="Исходное полевое селфи с рацией" class="ba-img">
+            </div>
+            <div class="ba-item">
+              <span class="ba-badge badge-after">2. Итог: Парадный портрет</span>
+              <img src="images/hero_cap_order_courage.jpg" alt="Парадный портрет с орденом" class="ba-img">
+            </div>
+          </div>
+        </div>
+
+        <!-- Опции, включенные в стоимость -->
+        <div class="hero-options-row">
+          <div class="hero-pill">🇷🇺 Любой флаг (РФ / род войск)</div>
+          <div class="hero-pill">🎖️ Любые награды и ордена</div>
+          <div class="hero-pill">🏷️ Именные шевроны и позывные</div>
+          <div class="hero-pill">✍️ Памятные надписи и даты</div>
+          <div class="hero-pill">💰 Фиксированная цена: 700 ₽</div>
+        </div>
+
+        <div style="text-align: center; margin-top: 26px;">
+          <a href="#calculator" class="btn btn-gold" onclick="setCalculatorService('hero')">Заказать портрет героя за 700 ₽</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       БЛОК «ДО И ПОСЛЕ: ФОТО НА ДОКУМЕНТЫ И РЕАЛИЗМ»
+       ========================================================================== -->
+  <section id="docs-section" class="section section-bg-parchment">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Фирменный реализм Карины</span>
+        <h2 class="section-title">Фото на документы из домашнего селфи</h2>
+        <div class="ornament-divider">
+          <span class="ornament-symbol">❄️ ✦ 🎄 2027 🎄 ✦ ❄️</span>
+        </div>
+        <p class="section-desc">
+          Сравните исходную фотографию со смартфона и итоговый студийный результат. Черты лица остаются полностью вашими — без искусственной кукольности.
+        </p>
+      </div>
+
+      <!-- Баннер уникального преимущества -->
+      <div class="usp-highlight-banner">
+        <strong>В чём главная фишка моих работ:</strong> Многие нейросети превращают лицо в нарисованный пластиковый муляж. Я работаю так, чтобы сохранить <strong>абсолютную идентичность вашей реальной внешности</strong>: форму губ, разрез глаз, мимику и взгляд. Вы получаете студийный результат, по которому вас гарантированно узнают в любых инстанциях!
+      </div>
+
+      <div class="doc-comparison-box">
+        <div class="before-after-box">
+          <div class="ba-item">
+            <span class="ba-badge">1. Исходник (Домашнее селфи)</span>
+            <img src="images/doc_source_selfie.jpg" alt="Исходное домашнее селфи" class="ba-img">
+          </div>
+          <div class="ba-item">
+            <span class="ba-badge badge-after">2. Результат (Студийный снимок)</span>
+            <img src="images/doc_final_studio.jpg" alt="Готовое студийное фото на белом фоне" class="ba-img">
+          </div>
+        </div>
+        <div style="text-align: center; margin-top: 18px;">
+          <p style="font-size: 0.95rem; color: var(--color-burgundy-deep); font-weight: 600;">
+            Стоимость услуги — всего 200 ₽ • Готовность за 1 день!
+          </p>
+          <a href="#calculator" class="btn btn-gold" style="margin-top: 10px;" onclick="setCalculatorService('docs')">Заказать фото на документы за 200 ₽</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Интерактивный калькулятор стоимости -->
+  <section id="calculator" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Прозрачный расчёт</span>
+        <h2 class="section-title">Калькулятор стоимости заказа</h2>
+        <div class="ornament-divider">
+          <span class="ornament-symbol">❄️ ✦ 🎄 2027 🎄 ✦ ❄️</span>
+        </div>
+        <p class="section-desc">
+          Выберите услугу, укажите параметры и нажмите кнопку связи — сообщение для мастера сформируется автоматически!
+        </p>
+      </div>
+
+      <div class="calculator-box">
+        <div class="calc-grid">
+          
+          <!-- Левая колонка выбора опций -->
+          <div class="calc-options">
+            <div class="calc-options-title">1. Выберите категорию услуги:</div>
+            
+            <div class="service-selector">
+              <div class="service-option active" data-service="halfface">
+                <div class="option-left">
+                  <div class="radio-dot"></div>
+                  <div>
+                    <div class="option-name">★ Ч/Б половинки лиц (Модульная арт-галерея)</div>
+                    <small style="color: #6B5558;">300 ₽ за человека/питомца, 1 правка включена</small>
+                  </div>
+                </div>
+                <div class="option-rate">300 ₽/чел</div>
+              </div>
+
+              <div class="service-option" data-service="calendar">
+                <div class="option-left">
+                  <div class="radio-dot"></div>
+                  <div>
+                    <div class="option-name">🎄 Новогодний настенный календарь на 2027 год</div>
+                    <small style="color: #6B5558;">400 ₽ за готовый настенный календарь с вашим фото</small>
+                  </div>
+                </div>
+                <div class="option-rate">400 ₽/шт</div>
+              </div>
+
+              <div class="service-option" data-service="family">
+                <div class="option-left">
+                  <div class="radio-dot"></div>
+                  <div>
+                    <div class="option-name">Семейный портрет («Портрет поколений» / диван)</div>
+                    <small style="color: #6B5558;">300 ₽ за человека, объединение родных с разных фото</small>
+                  </div>
+                </div>
+                <div class="option-rate">300 ₽/чел</div>
+              </div>
+
+              <div class="service-option" data-service="hero">
+                <div class="option-left">
+                  <div class="radio-dot"></div>
+                  <div>
+                    <div class="option-name">Портрет героя (полевой или парадный образ)</div>
+                    <small style="color: #6B5558;">Шевроны, позывные, ордена, медали, флаг</small>
+                  </div>
+                </div>
+                <div class="option-rate">700 ₽</div>
+              </div>
+
+              <div class="service-option" data-service="mourning">
+                <div class="option-left">
+                  <div class="radio-dot"></div>
+                  <div>
+                    <div class="option-name">Траурный портрет (портрет памяти)</div>
+                    <small style="color: #6B5558;">Неограниченно правок, смена одежды, прически, фона</small>
+                  </div>
+                </div>
+                <div class="option-rate">700 ₽</div>
+              </div>
+
+              <div class="service-option" data-service="docs">
+                <div class="option-left">
+                  <div class="radio-dot"></div>
+                  <div>
+                    <div class="option-name">Фото на документы / Деловой портрет</div>
+                    <small style="color: #6B5558;">Студийный свет и замена одежды из селфи</small>
+                  </div>
+                </div>
+                <div class="option-rate">200 ₽</div>
+              </div>
+            </div>
+
+            <!-- Блок счетчика участников или количества календарей -->
+            <div id="peopleCounterBox" class="people-counter-box">
+              <div>
+                <strong id="counterTitle" style="color: #380C14;">Количество человек (или питомцев):</strong>
+                <p id="counterSubtitle" style="font-size: 0.82rem; color: #6B5558; margin-top: 2px;">Для модульной арт-галереи «половинки лиц»</p>
+              </div>
+              <div class="counter-controls">
+                <button type="button" id="btnMinusPerson" class="btn-counter">−</button>
+                <span id="personCountVal" class="counter-val">5</span>
+                <button type="button" id="btnPlusPerson" class="btn-counter">+</button>
+              </div>
+            </div>
+
+            <!-- Памятка по условиям -->
+            <div style="background: var(--color-cream); padding: 16px; border-radius: 4px; border: 1px solid var(--color-border); font-size: 0.85rem; color: #553334;">
+              <strong>ℹ️ Важно:</strong> Для работы нужно <strong>2–3 фотографии</strong>, где хорошо видно лицо (желательно не селфи, четкие). Оплата — строго после согласования эскиза с водяным знаком!
+            </div>
+          </div>
+
+          <!-- Правая колонка: Итоговый расчет и кнопка заказа -->
+          <div class="calc-receipt">
+            <h4 class="calc-receipt-title">Ваш заказ:</h4>
+            
+            <div class="receipt-item">
+              <span>Услуга:</span>
+              <strong id="receiptServiceName">Семейный портрет</strong>
+            </div>
+
+            <div class="receipt-item">
+              <span>Расчёт:</span>
+              <span id="receiptDetails">3 чел. × 300 ₽</span>
+            </div>
+
+            <div class="receipt-item">
+              <span>Сходство:</span>
+              <strong style="color: var(--color-gold-bright);">100% без искажений</strong>
+            </div>
+
+            <div class="receipt-item">
+              <span>Предоплата:</span>
+              <strong style="color: var(--color-gold-bright);">0 ₽ (Оплата после работы)</strong>
+            </div>
+
+            <div class="receipt-divider"></div>
+
+            <div class="receipt-total">
+              <span class="receipt-total-label">Итого:</span>
+              <span id="receiptTotalPrice" class="receipt-total-val">900 ₽</span>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 10px;">
+              <a id="btnOrderTelegram" href="#" target="_blank" class="btn btn-gold receipt-btn">
+                <span>✈️ Заказать в Telegram</span>
+              </a>
+              <a id="btnOrderWhatsapp" href="#" target="_blank" class="btn btn-primary receipt-btn" style="background: #2E7D32; border-color: #4CAF50;">
+                <span>💬 Заказать в WhatsApp</span>
+              </a>
+            </div>
+
+            <p class="receipt-note">Кнопка сразу откроет чат с Кариной с заполненными параметрами вашего заказа</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Галерея работ / Примеры выполнения -->
+  <section id="gallery" class="section section-bg-parchment">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Портфолио мастерской</span>
+        <h2 class="section-title">Все примеры работ</h2>
+        <div class="ornament-divider">
+          <span class="ornament-symbol">❄️ ✦ 🎄 2027 🎄 ✦ ❄️</span>
+        </div>
+        <p class="section-desc">
+          Нажмите на любую фотографию, чтобы открыть её во весь экран.
+        </p>
+      </div>
+
+      <!-- Табы фильтрации -->
+      <div class="gallery-filter-tabs">
+        <button class="tab-btn active" data-filter="all">Все примеры</button>
+        <button class="tab-btn" data-filter="calendar" style="color: #1B4D3E; font-weight: 700;">🎄 Календарь 2027</button>
+        <button class="tab-btn" data-filter="halfface">Ч/Б половинки (Хит)</button>
+        <button class="tab-btn" data-filter="hero">Портреты героев на фоне флага</button>
+        <button class="tab-btn" data-filter="family">Семейные портреты</button>
+        <button class="tab-btn" data-filter="mourning">Портреты памяти</button>
+        <button class="tab-btn" data-filter="docs">На документы</button>
+      </div>
+
+      <!-- Сетка фотографий -->
+      <div class="gallery-grid">
+
+        <!-- 0. Новогодний календарь на 2027 год -->
+        <div class="gallery-card" data-category="calendar">
+          <div class="gallery-img-wrap">
+            <span class="gallery-tag" style="background: #1B4D3E; color: #ECC574;">🎄 Новинка 2027</span>
+            <img src="images/calendar_2027.jpg" alt="Праздничный настенный календарь 2027" class="gallery-img" style="object-position: top center;">
+          </div>
+          <div class="gallery-info">
+            <h4>Новогодний настенный календарь 2027</h4>
+            <p>Праздничная фотокомпозиция с вашим ребёнком под ёлкой и полная календарная сетка на 12 месяцев</p>
+          </div>
+        </div>
+
+        <!-- 1. Модульная галерея на стене над диваном -->
+        <div class="gallery-card" data-category="halfface">
+          <div class="gallery-img-wrap">
+            <span class="gallery-tag">Флагманский хит</span>
+            <img src="images/halfface_interior_gallery.jpg" alt="Половинки лиц над диваном в интерьере" class="gallery-img">
+          </div>
+          <div class="gallery-info">
+            <h4>Модульная галерея над диваном</h4>
+            <p>Итоговая экспозиция из 5 портретов семьи в стильных черных рамах в интерьере гостиной</p>
+          </div>
+        </div>
+
+        <!-- 2. Герой Александр Рябцев с дронами -->
+        <div class="gallery-card" data-category="hero">
+          <div class="gallery-img-wrap">
+            <span class="gallery-tag">Патриотический</span>
+            <img src="images/hero_drone_sky.jpg" alt="Портрет с дронами в небе" class="gallery-img">
+          </div>
+          <div class="gallery-info">
+            <h4>Мемориал с дронами в небе</h4>
+            <p>Парадная форма, тактическое снаряжение и памятная подпись</p>
+          </div>
+        </div>
+
+        <!-- 4. Портрет героя в тактической флисовой куртке -->
+        <div class="gallery-card" data-category="hero">
+          <div class="gallery-img-wrap">
+            <span class="gallery-tag">С флагом на кепке</span>
+            <img src="images/hero_tactical_fleece.jpg" alt="Портрет героя в флиске" class="gallery-img">
+          </div>
+          <div class="gallery-info">
+            <h4>Портрет с наградами и флагом</h4>
+            <p>Детализированный студийный образ из любительского полевого снимка</p>
+          </div>
+        </div>
+
+        <!-- 4.1. Герой с Орденом Мужества в кепке -->
+        <div class="gallery-card" data-category="hero">
+          <div class="gallery-img-wrap">
+            <span class="gallery-tag">Орден Мужества</span>
+            <img src="images/hero_cap_order_courage.jpg" alt="Парадный портрет с Орденом Мужества" class="gallery-img">
+          </div>
+          <div class="gallery-info">
+            <h4>С Орденом Мужества и лентой</h4>
+            <p>Камуфляжная форма с шевронами на фоне государственной награды</p>
+          </div>
+        </div>
+
+        <!-- 4.2. Герой в парадном кителе -->
+        <div class="gallery-card" data-category="hero">
+          <div class="gallery-img-wrap">
+            <span class="gallery-tag">Государственная награда</span>
+            <img src="images/hero_bald_order_courage.jpg" alt="Портрет защитника с орденом" class="gallery-img">
+          </div>
+          <div class="gallery-info">
+            <h4>Парадный портрет защитника</h4>
+            <p>Строгий тёмный фон, Орден Мужества и точное портретное сходство</p>
+          </div>
+        </div>
+
+        <!-- 5. Готовый напечатанный холст с отзывом -->
+        <div class="gallery-card" data-category="family">
+          <div class="gallery-img-wrap">
+            <span class="gallery-tag">Напечатанный холст</span>
+            <img src="images/client_review_canvas.jpg" alt="Отзыв клиента на готовом холсте" class="gallery-img">
+          </div>
+          <div class="gallery-info">
+            <h4>Реальный холст с отзывом заказчицы</h4>
+            <p>«Карина, это шедевр 🥹🥰😍 спасибо тебе огромное ❤️❤️❤️»</p>
+          </div>
+        </div>
+
+        <!-- 6. Семейный портрет поколений на диване -->
+        <div class="gallery-card" data-category="family">
+          <div class="gallery-img-wrap">
+            <span class="gallery-tag">Портрет поколений</span>
+            <img src="images/family_sofa_final.jpg" alt="Семейный портрет 5 человек на диване" class="gallery-img">
+          </div>
+          <div class="gallery-info">
+            <h4>Объединение семьи из 4 разных фото</h4>
+            <p>Собрали 4 поколения семьи вместе на одном уютном диване с букетом цветов</p>
+          </div>
+        </div>
+
+        <!-- 7. Семейный профиль Low-Key -->
+        <div class="gallery-card" data-category="family">
+          <div class="gallery-img-wrap">
+            <span class="gallery-tag">Профиль в темноте</span>
+            <img src="images/family_profile_lowkey.jpg" alt="Профиль семьи в низком ключе" class="gallery-img">
+          </div>
+          <div class="gallery-info">
+            <h4>Семейный профиль со студийным светом</h4>
+            <p>Папа, мама, дети и собака в единой шеренге на глубоком черном фоне</p>
+          </div>
+        </div>
+
+        <!-- 8. Модуль лица: Питомец -->
+        <div class="gallery-card" data-category="halfface">
+          <div class="gallery-img-wrap">
+            <span class="gallery-tag">Ч/Б половинки</span>
+            <img src="images/halfface_cat.jpg" alt="Портрет кота" class="gallery-img">
+          </div>
+          <div class="gallery-info">
+            <h4>Арт-портрет домашнего любимца</h4>
+            <p>Полноценный участник семейной модульной галереи над диваном</p>
+          </div>
+        </div>
+
+        <!-- 9. Траурный портрет памяти -->
+        <div class="gallery-card" data-category="mourning">
+          <div class="gallery-img-wrap">
+            <span class="gallery-tag">Портрет памяти</span>
+            <img src="images/mourning_portrait_ribbon.jpg" alt="Траурный портрет" class="gallery-img">
+          </div>
+          <div class="gallery-info">
+            <h4>Благородный портрет с контровым светом</h4>
+            <p>Чёрная водолазка, мягкий свет и аккуратная траурная лента (безлимит правок)</p>
+          </div>
+        </div>
+
+        <!-- 10. Деловой портрет / документы -->
+        <div class="gallery-card" data-category="docs">
+          <div class="gallery-img-wrap">
+            <span class="gallery-tag">100% реализм</span>
+            <img src="images/doc_final_studio.jpg" alt="Студийное фото из селфи" class="gallery-img">
+          </div>
+          <div class="gallery-info">
+            <h4>Студийный деловой портрет из селфи</h4>
+            <p>Идеальное портретное сходство без искажений внешности (всего 200 ₽)</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Секция «Как заказать» и Требования к фотографиям -->
+  <section id="how-it-works" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Просто, честно и прозрачно</span>
+        <h2 class="section-title">Как создаётся ваш портрет</h2>
+        <div class="ornament-divider">
+          <span class="ornament-symbol">❄️ ✦ 🎄 2027 🎄 ✦ ❄️</span>
+        </div>
+      </div>
+
+      <!-- 4 шага работы -->
+      <div class="workflow-steps">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h4>Отправка фото</h4>
+          <p>Вы присылаете 2–3 фото лица в Telegram или WhatsApp и описываете ваши пожелания по стилю и оформлению.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h4>Создание эскиза</h4>
+          <p>Я создаю портрет с точным сохранением ваших черт лица и присылаю эскиз с водяным знаком.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h4>Согласование и правки</h4>
+          <p>Вы оцениваете работу. Если нужно что-то поправить — мы вносим изменения до вашего полного одобрения.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">4</div>
+          <h4>Оплата и чистый оригинал</h4>
+          <p>Только после вашего восторга вы переводите оплату и получаете файл без водяного знака в высоком разрешении.</p>
+        </div>
+      </div>
+
+      <!-- Блок требований к фото -->
+      <div id="requirements" class="requirements-box">
+        <div class="req-col">
+          <h4><span style="color: #2E7D32;">✔</span> Для идеального результата мне нужно:</h4>
+          <ul>
+            <li>• <strong>2–3 фотографии</strong>, где хорошо видно лицо</li>
+            <li>• Желательно <strong>не селфи</strong> (или сделанные на расстоянии вытянутой руки, чтобы не искажались пропорции носа и скул)</li>
+            <li>• Чёткие кадры при хорошем дневном или комнатном свете</li>
+            <li>• Можно прислать несколько фото — я выберу самый удачный ракурс!</li>
+          </ul>
+        </div>
+
+        <div class="req-col">
+          <h4><span style="color: #C62828;">✖</span> Сложные случаи (но мы справимся):</h4>
+          <ul>
+            <li>• Если есть только старые помятые архивные фото или селфи — пришлите их на оценку!</li>
+            <li>• Для траурных портретов я часто работаю даже со сложными кадрами и возвращаю чёткость глазам и лицу.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Отзывы заказчиков -->
+  <section id="reviews" class="section section-bg-parchment">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Слова благодарности</span>
+        <h2 class="section-title">Отзывы клиентов</h2>
+        <div class="ornament-divider">
+          <span class="ornament-symbol">❄️ ✦ 🎄 2027 🎄 ✦ ❄️</span>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="quote-icon">“</div>
+          <p class="review-text">«Карина, это просто шедевр 🥹🥰😍! Спасибо тебе огромное! Заказывали силуэтный портрет всей нашей большой семьи с собакой. Напечатали на холсте — висит в гостиной, все гости в полном восторге!»</p>
+          <div class="review-author">
+            <div class="author-avatar">А</div>
+            <div class="author-info">
+              <h5>Анна Сергеевна</h5>
+              <p>Заказ семейного портрета на холсте</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="quote-icon">“</div>
+          <p class="review-text">«Огромная благодарность за портрет на фоне флага России и с медалями! Настоящий парадный образ Героя, очень аккуратно прорисованы шевроны. И главное — папа выглядит абсолютно как в жизни, без всякого пластика.»</p>
+          <div class="review-author">
+            <div class="author-avatar">Д</div>
+            <div class="author-info">
+              <h5>Дмитрий и семья</h5>
+              <p>Портрет героя на фоне флага</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="quote-icon">“</div>
+          <p class="review-text">«Ч/б половинки лиц — это восторг! Повесили над серым диваном в тонких черных рамах: я, муж, двое деток и наш кот. Выглядит как стильная европейская фотогалерея. Все спрашивают контакты!»</p>
+          <div class="review-author">
+            <div class="author-avatar">Е</div>
+            <div class="author-info">
+              <h5>Елена В.</h5>
+              <p>Модульная галерея «Половинки лиц»</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Подвал сайта (Footer) -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Мастерская Карины</h3>
+          <p>
+            Создание семейных, памятных и парадных портретов с бережным сохранением 100% портретного сходства. Сохраняем теплоту взглядов и ценность каждого мгновения.
+          </p>
+          <div style="margin-top: 18px; color: var(--color-gold-light); font-size: 0.9rem;">
+            ⚜️ Telegram мастера: <a href="https://t.me/sakar1na" target="_blank" style="color: var(--color-gold-bright); font-weight: bold; text-decoration: underline;">@sakar1na</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Навигация</h4>
+          <ul class="footer-links">
+            <li><a href="#services">🎄 Календарь на 2027 год</a></li>
+            <li><a href="#flagship">★ Ч/Б половинки (Флагман)</a></li>
+            <li><a href="#generations">Портрет поколений (Объединение)</a></li>
+            <li><a href="#services">Семейные портреты (300 ₽/чел)</a></li>
+            <li><a href="#hero-gallery">Портреты героев СВО (700 ₽)</a></li>
+            <li><a href="#services">Траурный портрет (700 ₽)</a></li>
+            <li><a href="#docs-section">Фото на документы (200 ₽)</a></li>
+            <li><a href="#calculator">Калькулятор стоимости</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Связаться с мастером</h4>
+          <p style="font-size: 0.88rem; color: #EADEC9; margin-bottom: 14px;">
+            Отправьте ваши фото для бесплатной консультации и оценки качества:
+          </p>
+          <div class="contact-button-list">
+            <a href="https://t.me/sakar1na" target="_blank" class="btn-contact" style="background: rgba(46, 111, 64, 0.4); border-color: var(--color-gold);">
+              <span>✈️ Написать в Telegram (@sakar1na)</span>
+            </a>
+            <a href="https://api.whatsapp.com/send?text=Здравствуйте,%20Карина!%20Хочу%20проконсультироваться%20по%20поводу%20портрета." target="_blank" class="btn-contact">
+              <span>💬 Написать в WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Портретная мастерская Карины (<a href="https://t.me/sakar1na" target="_blank" style="color: var(--color-gold); text-decoration: none;">@sakar1na</a>). Все права защищены. 100% реалистичность без искажения внешности.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модальное окно просмотра изображений (Lightbox) -->
+  <div id="lightboxModal" class="lightbox-modal">
+    <div class="lightbox-content">
+      <span id="lightboxClose" class="lightbox-close">&times;</span>
+      <img id="lightboxImg" src="" alt="Увеличенное изображение" class="lightbox-img">
+      <div id="lightboxCaption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    function setCalculatorService(serviceKey) {
+      const option = document.querySelector(`.service-option[data-service="${serviceKey}"]`);
+      if (option) {
+        option.click();
+      }
+    }
+  </script>
+</body>
+</html>
