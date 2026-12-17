@@ -243,6 +243,57 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
+    // --- КАРУСЕЛЬ Ч/Б ПОЛОВИНОК (4 ЧЕЛОВЕКА И КОТ) ---
+    const carouselTrack = document.getElementById('halffaceCarouselTrack');
+    const carouselTiles = document.querySelectorAll('.halfface-strip .halfface-tile[data-slide-index]');
+    const btnCarouselPrev = document.getElementById('btnCarouselPrev');
+    const btnCarouselNext = document.getElementById('btnCarouselNext');
+    let activeSlideIndex = 0;
+
+    function updateCarouselActiveTile(index) {
+        activeSlideIndex = index;
+        carouselTiles.forEach(tile => {
+            tile.classList.toggle('active', Number(tile.dataset.slideIndex) === index);
+        });
+    }
+
+    function goToCarouselSlide(index) {
+        if (!carouselTrack || !carouselTiles.length) return;
+        const total = carouselTiles.length;
+        const targetIndex = (index + total) % total;
+        const slideWidth = carouselTrack.clientWidth;
+        carouselTrack.scrollTo({ left: targetIndex * slideWidth, behavior: 'smooth' });
+        updateCarouselActiveTile(targetIndex);
+    }
+
+    if (carouselTrack && carouselTiles.length) {
+        carouselTiles.forEach(tile => {
+            tile.addEventListener('click', () => {
+                goToCarouselSlide(Number(tile.dataset.slideIndex));
+            });
+        });
+
+        if (btnCarouselPrev) {
+            btnCarouselPrev.addEventListener('click', () => goToCarouselSlide(activeSlideIndex - 1));
+        }
+
+        if (btnCarouselNext) {
+            btnCarouselNext.addEventListener('click', () => goToCarouselSlide(activeSlideIndex + 1));
+        }
+
+        let scrollDebounce;
+        carouselTrack.addEventListener('scroll', () => {
+            clearTimeout(scrollDebounce);
+            scrollDebounce = setTimeout(() => {
+                const width = carouselTrack.clientWidth;
+                if (width > 0) {
+                    const idx = Math.round(carouselTrack.scrollLeft / width);
+                    updateCarouselActiveTile(Math.max(0, Math.min(carouselTiles.length - 1, idx)));
+                }
+            }, 60);
+        }, { passive: true });
+    }
+
     // --- ЛАЙТБОКС ---
     const lightbox = document.getElementById('lightboxModal');
     const lightboxImg = document.getElementById('lightboxImg');

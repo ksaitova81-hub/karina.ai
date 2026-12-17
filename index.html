@@ -41,14 +41,12 @@
          ======================================================================== -->
     <section id="intro" class="hero-silk">
       <div class="hero-backdrop-wrap" aria-hidden="true">
-        <img src="images/karina_brand_portrait.jpg" alt="" class="hero-backdrop-img">
+        <img src="images/karina_brand_portrait.png" alt="" class="hero-backdrop-img">
       </div>
 
       <div class="hero-silk-inner">
         <div class="hero-silk-content">
           <p class="hero-eyebrow">4 ГОДА В ИИ-ФОТО • ТОЛЬКО ЦИФРОВЫЕ ФАЙЛЫ</p>
-          <h1 class="hero-silk-title">ИИ МАСТЕРСКАЯ<br>КАРИНЫ</h1>
-          <p class="hero-script">Как искусство</p>
           <p class="hero-silk-desc">
             Создаю реалистичные цифровые портреты со 100% сходством. Без рамок и печати — только готовые файлы высокого разрешения. Оплата строго после согласования.
           </p>
@@ -75,33 +73,79 @@
       <div class="section-inner">
 
         <div class="section-head-centered">
-          <span class="section-eyebrow">01 / ФЛАГМАН МАСТЕРСКОЙ</span>
-          <h2 class="section-heading-wine">Ч/Б ПОЛОВИНКИ ЛИЦ</h2>
-          <p class="section-script-wine">300 ₽ за цифровое фото</p>
+          <h2 class="section-heading-wine flagship-title-single">Ч/Б ПОЛОВИНКИ ЛИЦ</h2>
         </div>
 
-        <!-- Главная карточка флагмана без обрезки фото -->
-        <div class="flagship-main-card">
-          <div class="flagship-work-media">
-            <img src="images/halfface_woman.jpg" alt="Ч/Б половинка лица — цифровой портрет высокого разрешения" class="uncropped-work-img">
+        <!-- Две скруглённые карточки: карусель всех 5 половинок + пример в интерьере -->
+        <div class="flagship-duo-grid">
+
+          <!-- Карточка 1: Свайп-карусель всех 5 ч/б половинок (4 человека и кот) без лишнего текста -->
+          <div class="pearl-card flagship-carousel-card">
+            <div class="halfface-carousel-stage">
+              <div id="halffaceCarouselTrack" class="halfface-carousel-track" aria-label="Примеры ч/б половинок лиц">
+                <button type="button" class="halfface-slide lightbox-trigger" data-src="images/halfface_woman.jpg" data-caption="Ч/Б половинки — Мама (300 ₽)">
+                  <img src="images/halfface_woman.jpg" alt="Ч/Б половинка лица — Мама" class="uncropped-work-img">
+                </button>
+                <button type="button" class="halfface-slide lightbox-trigger" data-src="images/halfface_man.jpg" data-caption="Ч/Б половинки — Папа (300 ₽)">
+                  <img src="images/halfface_man.jpg" alt="Ч/Б половинка лица — Папа" class="uncropped-work-img">
+                </button>
+                <button type="button" class="halfface-slide lightbox-trigger" data-src="images/halfface_girl.jpg" data-caption="Ч/Б половинки — Дочка (300 ₽)">
+                  <img src="images/halfface_girl.jpg" alt="Ч/Б половинка лица — Дочка" class="uncropped-work-img">
+                </button>
+                <button type="button" class="halfface-slide lightbox-trigger" data-src="images/halfface_boy.jpg" data-caption="Ч/Б половинки — Сын (300 ₽)">
+                  <img src="images/halfface_boy.jpg" alt="Ч/Б половинка лица — Сын" class="uncropped-work-img">
+                </button>
+                <button type="button" class="halfface-slide lightbox-trigger" data-src="images/halfface_cat.jpg" data-caption="Ч/Б половинки — Кот (300 ₽)">
+                  <img src="images/halfface_cat.jpg" alt="Ч/Б половинка лица — Кот" class="uncropped-work-img">
+                </button>
+              </div>
+
+              <button type="button" id="btnCarouselPrev" class="carousel-nav-btn carousel-prev" aria-label="Предыдущий портрет">‹</button>
+              <button type="button" id="btnCarouselNext" class="carousel-nav-btn carousel-next" aria-label="Следующий портрет">›</button>
+
+              <span class="carousel-price-badge">300 ₽</span>
+            </div>
+
+            <div class="halfface-strip" role="tablist" aria-label="Выбор портрета в карусели">
+              <button type="button" class="halfface-tile active" data-slide-index="0">
+                <div class="halfface-tile-media">
+                  <img src="images/halfface_woman.jpg" alt="Мама">
+                </div>
+                <span class="halfface-tile-label">Мама</span>
+              </button>
+
+              <button type="button" class="halfface-tile" data-slide-index="1">
+                <div class="halfface-tile-media">
+                  <img src="images/halfface_man.jpg" alt="Папа">
+                </div>
+                <span class="halfface-tile-label">Папа</span>
+              </button>
+
+              <button type="button" class="halfface-tile" data-slide-index="2">
+                <div class="halfface-tile-media">
+                  <img src="images/halfface_girl.jpg" alt="Дочка">
+                </div>
+                <span class="halfface-tile-label">Дочка</span>
+              </button>
+
+              <button type="button" class="halfface-tile" data-slide-index="3">
+                <div class="halfface-tile-media">
+                  <img src="images/halfface_boy.jpg" alt="Сын">
+                </div>
+                <span class="halfface-tile-label">Сын</span>
+              </button>
+
+              <button type="button" class="halfface-tile" data-slide-index="4">
+                <div class="halfface-tile-media">
+                  <img src="images/halfface_cat.jpg" alt="Кот">
+                </div>
+                <span class="halfface-tile-label">Кот</span>
+              </button>
+            </div>
           </div>
 
-          <div class="flagship-main-body">
-            <span class="wine-pill">300 ₽ / цифровое фото</span>
-            <h3 class="card-heading-wine">Модульная ч/б серия</h3>
-            <p class="card-text-body">
-              Цифровая серия портретов в высоком разрешении для самостоятельной печати: мама, папа, дети и питомцы. Без рамок — только готовые файлы. Оплата строго после согласования эскиза.
-            </p>
-            <a href="#calculator" class="btn-pill-rose" data-select-service="halfface">
-              <span>рассчитать галерею</span>
-            </a>
-          </div>
-        </div>
-
-        <!-- Две скруглённые карточки: пример в интерьере и 5 квадратов в одну строчку -->
-        <div class="flagship-sub-grid">
-
-          <div class="pearl-card">
+          <!-- Карточка 2: Пример в интерьере + кнопка «рассчитать галерею» -->
+          <div class="pearl-card pearl-card-interior">
             <div class="pearl-card-media">
               <img src="images/halfface_interior_gallery.jpg" alt="Пример размещения 5 цифровых портретов в тонких рамах над диваном" class="interior-uncropped-img">
             </div>
@@ -111,57 +155,8 @@
               <p class="card-text-body">
                 5 постеров можно поместить в тонкие рамки над диваном — 1 500 ₽ за всю семью. Вы получаете готовые цифровые файлы высокого разрешения (без рамок и печати).
               </p>
-            </div>
-          </div>
-
-          <div class="pearl-card pearl-card-portraits">
-            <div class="pearl-card-body">
-              <span class="wine-pill">Единая линия глаз</span>
-              <h3 class="card-subheading-wine">Каждый портрет</h3>
-
-              <div class="halfface-strip">
-                <button type="button" class="halfface-tile lightbox-trigger" data-src="images/halfface_woman.jpg" data-caption="Ч/Б половинки — Мама (300 ₽)">
-                  <div class="halfface-tile-media">
-                    <img src="images/halfface_woman.jpg" alt="Портрет половины лица — Мама">
-                  </div>
-                  <span class="halfface-tile-label">Мама</span>
-                </button>
-
-                <button type="button" class="halfface-tile lightbox-trigger" data-src="images/halfface_man.jpg" data-caption="Ч/Б половинки — Папа (300 ₽)">
-                  <div class="halfface-tile-media">
-                    <img src="images/halfface_man.jpg" alt="Портрет половины лица — Папа">
-                  </div>
-                  <span class="halfface-tile-label">Папа</span>
-                </button>
-
-                <button type="button" class="halfface-tile lightbox-trigger" data-src="images/halfface_girl.jpg" data-caption="Ч/Б половинки — Дочка (300 ₽)">
-                  <div class="halfface-tile-media">
-                    <img src="images/halfface_girl.jpg" alt="Портрет половины лица — Дочка">
-                  </div>
-                  <span class="halfface-tile-label">Дочка</span>
-                </button>
-
-                <button type="button" class="halfface-tile lightbox-trigger" data-src="images/halfface_boy.jpg" data-caption="Ч/Б половинки — Сын (300 ₽)">
-                  <div class="halfface-tile-media">
-                    <img src="images/halfface_boy.jpg" alt="Портрет половины лица — Сын">
-                  </div>
-                  <span class="halfface-tile-label">Сын</span>
-                </button>
-
-                <button type="button" class="halfface-tile lightbox-trigger" data-src="images/halfface_cat.jpg" data-caption="Ч/Б половинки — Питомец (300 ₽)">
-                  <div class="halfface-tile-media">
-                    <img src="images/halfface_cat.jpg" alt="Портрет половины лица — Питомец">
-                  </div>
-                  <span class="halfface-tile-label">Питомец</span>
-                </button>
-              </div>
-
-              <p class="card-text-body">
-                Лица выравниваются по единой линии глаз и масштабу для цельного арт-ансамбля. Включена 1 правка эскиза. Нажмите на миниатюру, чтобы открыть портрет целиком.
-              </p>
-
               <a href="#calculator" class="btn-pill-rose" data-select-service="halfface">
-                <span>выбрать в калькуляторе</span>
+                <span>рассчитать галерею</span>
               </a>
             </div>
           </div>
