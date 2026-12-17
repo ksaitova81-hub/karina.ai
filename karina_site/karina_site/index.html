@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ИИ мастерская Карины — Ч/Б половинки лиц, калькулятор и галерея</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка сайта -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="#intro" class="brand">
+        <span class="brand-title">ИИ мастерская Карины</span>
+        <span class="brand-dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Основная навигация">
+        <a href="#intro" class="nav-link">О мастере</a>
+        <a href="#flagship" class="nav-link">Флагман</a>
+        <a href="#calculator" class="nav-link">Калькулятор</a>
+        <a href="#gallery" class="nav-link">Галерея</a>
+        <a href="#calculator" class="nav-link nav-link-accent" data-select-service="halfface">Заказать</a>
+      </nav>
+
+      <div class="header-contacts">
+        <a href="https://t.me/sakar1na" target="_blank" rel="noopener" class="header-contact-link">Telegram</a>
+        <a href="https://api.whatsapp.com/send?phone=79373642783" target="_blank" rel="noopener" class="header-contact-link">WhatsApp</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========================================================================
+         01. ЗНАКОМСТВО С МАСТЕРОМ: ИИ МАСТЕРСКАЯ КАРИНЫ
+         ======================================================================== -->
+    <section id="intro" class="intro-section" data-section-index="01">
+      <div class="editorial-hero">
+        <div class="hero-content">
+          <h1 class="hero-headline hero-headline-brand">
+            <span class="headline-row">ИИ МАСТЕРСКАЯ</span>
+            <span class="headline-row"><em>КАРИНЫ</em></span>
+          </h1>
+
+          <div class="hero-meta">
+            <p class="hero-kicker">ЗНАКОМСТВО • 4 ГОДА В ИИ ФОТО</p>
+            <p class="hero-desc">
+              Меня зовут Карина. Я уже 4 года занимаюсь ИИ-фотографией и создаю реалистичные цифровые портреты со 100% сходством. Вы можете выбрать подходящий формат для себя из моей галереи работ — оплата строго после согласования эскиза.
+            </p>
+            <a href="#gallery" class="editorial-cta">
+              <span>СМОТРЕТЬ ГАЛЕРЕЮ РАБОТ</span>
+              <span class="cta-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-portrait-frame hero-brand-frame">
+            <img src="images/karina_brand_portrait.jpg" alt="Карина — основатель ИИ мастерской Карины" class="hero-portrait-img">
+          </div>
+          <a href="#gallery" class="hero-crimson-tag" aria-label="Перейти в галерею работ — 4 года в ИИ фото">
+            <span class="tag-price tag-price-compact">4 ГОДА</span>
+            <span class="tag-caption">В ИИ ФОТО</span>
+          </a>
+        </div>
+
+        <aside class="hero-index" aria-label="Навигация по разделам">
+          <a href="#intro" class="index-item active" data-index-target="intro">01</a>
+          <span class="index-line" aria-hidden="true"></span>
+          <a href="#flagship" class="index-item" data-index-target="flagship">02</a>
+          <a href="#calculator" class="index-item" data-index-target="calculator">03</a>
+          <a href="#gallery" class="index-item" data-index-target="gallery">04</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         02. ФЛАГМАНСКИЙ ПРОДУКТ: Ч/Б ПОЛОВИНКИ ЛИЦ
+         ======================================================================== -->
+    <section id="flagship" class="flagship-section" data-section-index="02">
+
+      <!-- Band A: Flagship Editorial Feature -->
+      <div class="flagship-feature">
+        <div class="hero-content">
+          <span class="section-kicker">02 / ФЛАГМАН • 300 ₽ / ЦИФРОВОЕ ФОТО</span>
+          <h2 class="flagship-headline">
+            <span class="headline-row">ПОЛОВИНКИ</span>
+            <span class="headline-row"><em>Ч/Б</em> ГАЛЕРЕЯ</span>
+          </h2>
+
+          <div class="hero-meta">
+            <p class="hero-desc">
+              Цифровая серия портретов в высоком разрешении для самостоятельной печати: мама, папа, дети и питомцы. Без рамок — только готовые файлы. Оплата строго после согласования эскиза.
+            </p>
+            <a href="#calculator" class="editorial-cta" data-select-service="halfface">
+              <span>РАССЧИТАТЬ ГАЛЕРЕЮ</span>
+              <span class="cta-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-portrait-frame flagship-work-frame">
+            <img src="images/halfface_woman.jpg" alt="Ч/Б половинка лица — портрет высокого разрешения" class="hero-portrait-img flagship-work-img">
+          </div>
+          <a href="#calculator" class="hero-crimson-tag" data-select-service="halfface" aria-label="Рассчитать стоимость — 300 ₽ за портрет">
+            <span class="tag-price">300 ₽</span>
+            <span class="tag-caption">ЗА ПОРТРЕТ</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Band B: Asymmetrical 50/50 Split Spread -->
+      <div class="flagship-split">
+
+        <!-- Left 50%: Deep Crimson + Vertical Noir Strip -->
+        <div class="split-crimson">
+          <div class="vertical-strip" aria-hidden="true">
+            <div class="vertical-strip-track">
+              <span>ФЛАГМАН • ЦИФРОВОЕ ФОТО • 300 ₽ • БЕЗ РАМОК</span>
+              <span>ФЛАГМАН • ЦИФРОВОЕ ФОТО • 300 ₽ • БЕЗ РАМОК</span>
+            </div>
+          </div>
+
+          <div class="split-crimson-body">
+            <div class="split-crimson-media">
+              <img src="images/halfface_interior_gallery.jpg" alt="Пример размещения 5 цифровых портретов в тонких рамах над диваном" class="split-interior-img">
+              <div class="split-crimson-vignette" aria-hidden="true"></div>
+            </div>
+
+            <div class="split-crimson-overlay">
+              <h2 class="split-crimson-title">ПРИМЕР В ИНТЕРЬЕРЕ</h2>
+              <p class="split-crimson-text">
+                5 постеров можно поместить в тонкие рамки над диваном — 1 500 ₽ за всю семью. Вы получаете готовые цифровые файлы высокого разрешения (без рамок и печати).
+              </p>
+              <a href="#calculator" class="editorial-cta editorial-cta-light" data-select-service="halfface">
+                <span>РАССЧИТАТЬ СТОИМОСТЬ</span>
+                <span class="cta-arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+
+            <div class="editorial-stamp" aria-hidden="true">
+              <svg viewBox="0 0 120 120" width="96" height="96">
+                <defs>
+                  <path id="stampCircle" d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" />
+                </defs>
+                <text>
+                  <textPath href="#stampCircle" startOffset="0%">
+                    100% СХОДСТВО • ОПЛАТА ПОСЛЕ • 100% СХОДСТВО •
+                  </textPath>
+                </text>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 50%: Alabaster Curated Strip -->
+        <div class="split-curated">
+          <div class="split-curated-header">
+            <h2 class="split-curated-title">
+              КАЖДЫЙ<br>ПОРТРЕТ<span class="crimson-asterisk" aria-hidden="true">*</span>
+            </h2>
+          </div>
+
+          <div class="halfface-strip">
+            <button type="button" class="halfface-tile lightbox-trigger" data-src="images/halfface_woman.jpg" data-caption="Ч/Б половинки — Мама (300 ₽)">
+              <div class="halfface-tile-media">
+                <img src="images/halfface_woman.jpg" alt="Портрет половины лица — Мама">
+              </div>
+              <span class="halfface-tile-label">Мама</span>
+            </button>
+
+            <button type="button" class="halfface-tile lightbox-trigger" data-src="images/halfface_man.jpg" data-caption="Ч/Б половинки — Папа (300 ₽)">
+              <div class="halfface-tile-media">
+                <img src="images/halfface_man.jpg" alt="Портрет половины лица — Папа">
+              </div>
+              <span class="halfface-tile-label">Папа</span>
+            </button>
+
+            <button type="button" class="halfface-tile lightbox-trigger" data-src="images/halfface_girl.jpg" data-caption="Ч/Б половинки — Дочка (300 ₽)">
+              <div class="halfface-tile-media">
+                <img src="images/halfface_girl.jpg" alt="Портрет половины лица — Дочка">
+              </div>
+              <span class="halfface-tile-label">Дочка</span>
+            </button>
+
+            <button type="button" class="halfface-tile lightbox-trigger" data-src="images/halfface_boy.jpg" data-caption="Ч/Б половинки — Сын (300 ₽)">
+              <div class="halfface-tile-media">
+                <img src="images/halfface_boy.jpg" alt="Портрет половины лица — Сын">
+              </div>
+              <span class="halfface-tile-label">Сын</span>
+            </button>
+
+            <button type="button" class="halfface-tile lightbox-trigger" data-src="images/halfface_cat.jpg" data-caption="Ч/Б половинки — Питомец (300 ₽)">
+              <div class="halfface-tile-media">
+                <img src="images/halfface_cat.jpg" alt="Портрет половины лица — Питомец">
+              </div>
+              <span class="halfface-tile-label">Питомец</span>
+            </button>
+          </div>
+
+          <div class="split-curated-footer">
+            <p class="split-curated-desc">
+              Лица выравниваются по единой линии глаз и масштабу. Вы получаете готовые цифровые файлы высокого разрешения для самостоятельной печати (без рамок). Включена 1 правка эскиза.
+            </p>
+            <a href="#calculator" class="editorial-cta" data-select-service="halfface">
+              <span>ВЫБРАТЬ В КАЛЬКУЛЯТОРЕ</span>
+              <span class="cta-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         03. КАЛЬКУЛЯТОР СТОИМОСТИ
+         ======================================================================== -->
+    <section id="calculator" class="calculator-section" data-section-index="03">
+      <div class="calc-split">
+
+        <!-- Left Column: Service Selection -->
+        <div class="calc-left">
+          <div class="section-heading-block">
+            <span class="section-kicker">03 / КАЛЬКУЛЯТОР</span>
+            <h2 class="section-title">РАСЧЁТ <em>СТОИМОСТИ</em></h2>
+          </div>
+
+          <div class="service-selector" role="radiogroup" aria-label="Категория услуги">
+
+            <button type="button" class="service-option active" data-service="halfface">
+              <div class="option-main">
+                <span class="option-name">Ч/Б половинки лиц</span>
+                <span class="option-sub">Цифровые файлы высокого разрешения (без рамок), 1 правка включена</span>
+              </div>
+              <span class="option-rate">300 ₽ / чел.</span>
+            </button>
+
+            <button type="button" class="service-option" data-service="family">
+              <div class="option-main">
+                <span class="option-name">Портрет поколений</span>
+                <span class="option-sub">Профили семьи на тёмном фоне из разных фото</span>
+              </div>
+              <span class="option-rate">300 ₽ / чел.</span>
+            </button>
+
+            <button type="button" class="service-option" data-service="hero">
+              <div class="option-main">
+                <span class="option-name">Портрет героя</span>
+                <span class="option-sub">Полевой или парадный образ, награды, шевроны</span>
+              </div>
+              <span class="option-rate">700 ₽</span>
+            </button>
+
+            <button type="button" class="service-option" data-service="mourning">
+              <div class="option-main">
+                <span class="option-name">Траурный портрет</span>
+                <span class="option-sub">Портрет памяти, безлимит правок</span>
+              </div>
+              <span class="option-rate">700 ₽</span>
+            </button>
+
+            <button type="button" class="service-option" data-service="calendar">
+              <div class="option-main">
+                <span class="option-name">Календарь на 2027 год</span>
+                <span class="option-sub">Цифровой макет с вашим фото и сеткой на 12 месяцев для печати</span>
+              </div>
+              <span class="option-rate">400 ₽ / шт.</span>
+            </button>
+
+            <button type="button" class="service-option" data-service="docs">
+              <div class="option-main">
+                <span class="option-name">Фото на документы</span>
+                <span class="option-sub">Студийный свет и деловая одежда из селфи</span>
+              </div>
+              <span class="option-rate">200 ₽</span>
+            </button>
+
+          </div>
+
+          <div id="peopleCounterBox" class="people-counter-box">
+            <div class="counter-copy">
+              <strong id="counterTitle">Количество человек (или питомцев):</strong>
+              <p id="counterSubtitle">Готовые цифровые файлы высокого разрешения для самостоятельной печати</p>
+            </div>
+            <div class="counter-controls">
+              <button type="button" id="btnMinusPerson" class="btn-counter" aria-label="Уменьшить количество">−</button>
+              <span id="personCountVal" class="counter-val">5</span>
+              <button type="button" id="btnPlusPerson" class="btn-counter" aria-label="Увеличить количество">+</button>
+            </div>
+          </div>
+
+          <p class="calc-note">
+            Только цифровые файлы (без печати и рамок). Для работы достаточно 2–3 чётких фото. Предоплата 0 ₽ — оплата только после утверждения эскиза.
+          </p>
+        </div>
+
+        <!-- Right Column: Noir Receipt -->
+        <aside class="calc-receipt" aria-label="Итоговый расчёт">
+          <div class="receipt-top">
+            <div class="receipt-header">
+              <span>ВАШ ЗАКАЗ</span>
+              <span class="receipt-dot" aria-hidden="true"></span>
+            </div>
+
+            <div class="receipt-rows">
+              <div class="receipt-item">
+                <span class="receipt-label">Услуга</span>
+                <strong id="receiptServiceName" class="receipt-value">Ч/Б половинки лиц (Модульная галерея)</strong>
+              </div>
+              <div class="receipt-item">
+                <span class="receipt-label">Расчёт</span>
+                <span id="receiptDetails" class="receipt-value">5 чел./питомец × 300 ₽</span>
+              </div>
+              <div class="receipt-item">
+                <span class="receipt-label">Формат</span>
+                <strong class="receipt-value">Цифровой файл (без рамок)</strong>
+              </div>
+              <div class="receipt-item">
+                <span class="receipt-label">Сходство</span>
+                <strong class="receipt-value">100% без искажений</strong>
+              </div>
+              <div class="receipt-item">
+                <span class="receipt-label">Предоплата</span>
+                <strong class="receipt-value">0 ₽ (после согласования)</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="receipt-bottom">
+            <div class="receipt-total">
+              <span class="receipt-total-label">ИТОГО</span>
+              <span id="receiptTotalPrice" class="receipt-total-val">1 500 ₽</span>
+            </div>
+
+            <div class="receipt-actions">
+              <a id="btnOrderTelegram" href="https://t.me/sakar1na" target="_blank" rel="noopener" class="btn-editorial-crimson">
+                <span>ЗАКАЗАТЬ В TELEGRAM</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <a id="btnOrderWhatsapp" href="https://api.whatsapp.com/send?phone=79373642783" target="_blank" rel="noopener" class="btn-editorial-outline">
+                <span>НАПИСАТЬ В WHATSAPP</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+
+            <p class="receipt-footnote">
+              При нажатии откроется чат с Кариной с готовым текстом заказа.
+            </p>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         04. ГАЛЕРЕЯ РАБОТ
+         ======================================================================== -->
+    <section id="gallery" class="gallery-section" data-section-index="04">
+      <div class="gallery-container">
+
+        <div class="gallery-header">
+          <div class="section-heading-block">
+            <span class="section-kicker">04 / ГАЛЕРЕЯ</span>
+            <h2 class="section-title">ИЗБРАННЫЕ <em>РАБОТЫ</em></h2>
+          </div>
+
+          <div class="gallery-filter-tabs" role="tablist" aria-label="Фильтр галереи">
+            <button type="button" class="tab-btn active" data-filter="all">Все</button>
+            <button type="button" class="tab-btn" data-filter="halfface">Ч/Б половинки</button>
+            <button type="button" class="tab-btn" data-filter="family">Семейные</button>
+            <button type="button" class="tab-btn" data-filter="hero">Герои</button>
+            <button type="button" class="tab-btn" data-filter="mourning">Память</button>
+            <button type="button" class="tab-btn" data-filter="docs">Документы</button>
+            <button type="button" class="tab-btn" data-filter="calendar">Календарь</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+
+          <article class="gallery-card" data-category="halfface">
+            <div class="gallery-img-wrap">
+              <img src="images/halfface_interior_gallery.jpg" alt="Пример в интерьере заказчика" class="gallery-img img-center">
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-tag">Ч/Б половинки</span>
+              <h4>Пример в интерьере заказчика</h4>
+              <p>5 цифровых портретов, распечатанных заказчиком самостоятельно (мы делаем только цифровые файлы, без рамок)</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="family">
+            <div class="gallery-img-wrap gallery-img-contain">
+              <img src="images/family_profile_lowkey.jpg" alt="Портрет поколений в профиль" class="gallery-img img-contain">
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-tag">Семейные</span>
+              <h4>Портрет поколений в профиль</h4>
+              <p>Шеренга профилей семьи и питомца на глубоком тёмном фоне</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="family">
+            <div class="gallery-img-wrap gallery-img-contain">
+              <img src="images/family_sofa_final.jpg" alt="Объединение семьи из 4 фото" class="gallery-img img-contain">
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-tag">Семейные</span>
+              <h4>Объединение семьи из 4 фото</h4>
+              <p>Четыре поколения собраны вместе с разных домашних снимков</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="hero">
+            <div class="gallery-img-wrap">
+              <img src="images/hero_tactical_fleece.jpg" alt="Портрет героя: полевой образ" class="gallery-img img-portrait">
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-tag">Герои</span>
+              <h4>Портрет героя: полевой образ</h4>
+              <p>Тактическая форма, армейский жетон, награды и флаг из полевого снимка</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="hero">
+            <div class="gallery-img-wrap">
+              <img src="images/hero_cap_order_courage.jpg" alt="Портрет с Орденом Мужества" class="gallery-img img-portrait">
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-tag">Герои</span>
+              <h4>Портрет с Орденом Мужества</h4>
+              <p>Камуфляжная форма с шевронами на фоне государственной награды</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="hero">
+            <div class="gallery-img-wrap">
+              <img src="images/hero_drone_sky.jpg" alt="Тактический портрет" class="gallery-img img-portrait">
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-tag">Герои</span>
+              <h4>Тактический портрет</h4>
+              <p>Боевая экипировка, шлем и атмосферный небесный фон</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="mourning">
+            <div class="gallery-img-wrap">
+              <img src="images/mourning_portrait_ribbon.jpg" alt="Портрет памяти" class="gallery-img img-portrait">
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-tag">Память</span>
+              <h4>Портрет памяти</h4>
+              <p>Деликатная реставрация, мягкий контровый свет и безлимит правок</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="docs">
+            <div class="gallery-img-wrap">
+              <img src="images/doc_final_studio.jpg" alt="Студийное фото на документы" class="gallery-img img-portrait">
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-tag">Документы</span>
+              <h4>Студийное фото на документы</h4>
+              <p>Деловой образ и ровный свет из домашнего селфи без искажений</p>
+            </div>
+          </article>
+
+          <article class="gallery-card" data-category="calendar">
+            <div class="gallery-img-wrap">
+              <img src="images/calendar_2027.jpg" alt="Цифровой макет календаря 2027" class="gallery-img img-portrait">
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-tag">Календарь</span>
+              <h4>Цифровой макет календаря 2027</h4>
+              <p>Праздничная фотокомпозиция с сеткой на 12 месяцев — цифровой файл для печати</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Минималистичный подвал -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-copy">© 2026 ИИ МАСТЕРСКАЯ КАРИНЫ</div>
+
+      <nav class="footer-links" aria-label="Ссылки в подвале">
+        <a href="#intro">О мастере</a>
+        <a href="#flagship">Флагман</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#gallery">Галерея</a>
+        <span>Только цифровые фото • Оплата после согласования</span>
+      </nav>
+
+      <div class="footer-socials">
+        <a href="https://t.me/sakar1na" target="_blank" rel="noopener">Telegram @sakar1na</a>
+        <a href="https://api.whatsapp.com/send?phone=79373642783" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Вертикальная боковая вкладка Telegram -->
+  <a href="https://t.me/sakar1na" target="_blank" rel="noopener" class="floating-side-tab" aria-label="Написать в Telegram">
+    <span>TELEGRAM</span>
+  </a>
+
+  <!-- Модальное окно просмотра изображений -->
+  <div id="lightboxModal" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Просмотр фотографии">
+    <div class="lightbox-content">
+      <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Закрыть">&times;</button>
+      <img id="lightboxImg" src="" alt="Увеличенное изображение" class="lightbox-img">
+      <div id="lightboxCaption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
