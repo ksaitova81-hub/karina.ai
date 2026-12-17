@@ -10,6 +10,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const BRAND_PORTRAIT_FALLBACKS = [
         'karina_site/images/karina_brand_portrait.png',
         'images/karina_brand_portrait.png',
+        'karina_site/karina_brand_portrait.png',
+        'karina_brand_portrait.png',
         'karina_site/images/karina_brand_portrait.jpg',
         'images/karina_brand_portrait.jpg'
     ];
