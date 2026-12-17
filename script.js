@@ -6,6 +6,30 @@
 
 document.addEventListener('DOMContentLoaded', () => {
 
+    // --- РЕЗЕРВНЫЙ ПОИСК ПУТИ ДЛЯ ИЗОБРАЖЕНИЙ ---
+    function applyImageFallback(img) {
+        if (!img || img.id === 'lightboxImg' || img.dataset.fallbackApplied) return;
+        const rawSrc = img.getAttribute('src') || '';
+        let altSrc = '';
+        if (rawSrc.startsWith('images/')) {
+            altSrc = 'karina_site/' + rawSrc;
+        } else if (rawSrc.startsWith('karina_site/images/')) {
+            altSrc = rawSrc.replace(/^karina_site\//, '');
+        }
+        if (altSrc) {
+            img.dataset.fallbackApplied = '1';
+            img.setAttribute('src', altSrc);
+        }
+    }
+
+    document.querySelectorAll('img').forEach(img => {
+        if (img.id === 'lightboxImg') return;
+        img.addEventListener('error', () => applyImageFallback(img));
+        if (img.complete && img.naturalWidth === 0 && img.getAttribute('src')) {
+            applyImageFallback(img);
+        }
+    });
+
     // --- ДАННЫЕ УСЛУГ И ЦЕН ---
     const PRICING = {
         halfface: {
@@ -254,7 +278,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
         document.querySelectorAll('.lightbox-trigger').forEach(trigger => {
             trigger.addEventListener('click', () => {
-                const src = trigger.dataset.src;
+                const thumb = trigger.querySelector('img');
+                const src = thumb?.currentSrc || thumb?.src || trigger.dataset.src;
                 const caption = trigger.dataset.caption || '';
                 if (src) {
                     openLightbox(src, caption);
