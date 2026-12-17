@@ -324,21 +324,31 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // --- ИНДИКАТОР АКТИВНОГО РАЗДЕЛА В HERO (01 / 02 / 03) ---
-    const indexItems = document.querySelectorAll('.hero-index .index-item');
+    // --- ИНДИКАТОР АКТИВНОГО РАЗДЕЛА (HERO И НИЖНЕЕ МОБИЛЬНОЕ МЕНЮ) ---
+    const sectionTargets = document.querySelectorAll('.hero-index .index-item, .mobile-app-nav .mobile-tab[data-index-target]');
+    const mobileTabs = document.querySelectorAll('.mobile-app-nav .mobile-tab[data-index-target]');
     const observedSections = document.querySelectorAll('section[data-section-index]');
 
-    if (indexItems.length && observedSections.length && 'IntersectionObserver' in window) {
+    function setActiveSectionNav(targetId) {
+        sectionTargets.forEach(item => {
+            item.classList.toggle('active', item.dataset.indexTarget === targetId);
+        });
+    }
+
+    mobileTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+            setActiveSectionNav(tab.dataset.indexTarget);
+        });
+    });
+
+    if (sectionTargets.length && observedSections.length && 'IntersectionObserver' in window) {
         const observer = new IntersectionObserver(entries => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
-                    const targetId = entry.target.id;
-                    indexItems.forEach(item => {
-                        item.classList.toggle('active', item.dataset.indexTarget === targetId);
-                    });
+                    setActiveSectionNav(entry.target.id);
                 }
             });
-        }, { threshold: 0.35 });
+        }, { rootMargin: '-35% 0px -55% 0px', threshold: 0 });
 
         observedSections.forEach(sec => observer.observe(sec));
     }

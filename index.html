@@ -22,7 +22,6 @@
       </a>
 
       <nav class="nav-menu" id="navMenu" aria-label="Основная навигация">
-        <a href="#intro" class="nav-link">О мастере</a>
         <a href="#flagship" class="nav-link">Флагман</a>
         <a href="#calculator" class="nav-link">Калькулятор</a>
         <a href="#gallery" class="nav-link">Галерея</a>
@@ -43,57 +42,42 @@
   <main>
 
     <!-- ========================================================================
-         01. ЗНАКОМСТВО С МАСТЕРОМ: ИИ МАСТЕРСКАЯ КАРИНЫ
+         КОМПАКТНАЯ ШАПКА БРЕНДА С ПОРТРЕТНОЙ ПОДЛОЖКОЙ
          ======================================================================== -->
-    <section id="intro" class="intro-section" data-section-index="01">
-      <div class="editorial-hero">
-        <div class="hero-content">
-          <h1 class="hero-headline hero-headline-brand">
-            <span class="headline-row">ИИ МАСТЕРСКАЯ</span>
-            <span class="headline-row"><em>КАРИНЫ</em></span>
-          </h1>
-
-          <div class="hero-meta">
-            <p class="hero-kicker">ЗНАКОМСТВО • 4 ГОДА В ИИ ФОТО</p>
-            <p class="hero-desc">
-              Меня зовут Карина. Я уже 4 года занимаюсь ИИ-фотографией и создаю реалистичные цифровые портреты со 100% сходством. Вы можете выбрать подходящий формат для себя из моей галереи работ — оплата строго после согласования эскиза.
-            </p>
-            <a href="#gallery" class="editorial-cta">
-              <span>СМОТРЕТЬ ГАЛЕРЕЮ РАБОТ</span>
-              <span class="cta-arrow" aria-hidden="true">→</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="hero-visual">
-          <div class="hero-portrait-frame hero-brand-frame">
-            <img src="images/karina_brand_portrait.jpg" alt="Карина — основатель ИИ мастерской Карины" class="hero-portrait-img">
-          </div>
-          <a href="#gallery" class="hero-crimson-tag" aria-label="Перейти в галерею работ — 4 года в ИИ фото">
-            <span class="tag-price tag-price-compact">4 ГОДА</span>
-            <span class="tag-caption">В ИИ ФОТО</span>
+    <section id="intro" class="brand-banner">
+      <div class="brand-banner-bg" aria-hidden="true"></div>
+      <div class="brand-banner-inner">
+        <div class="brand-banner-main">
+          <p class="hero-kicker">4 ГОДА В ИИ ФОТО • ТОЛЬКО ЦИФРОВЫЕ ФАЙЛЫ • БЕЗ ПРЕДОПЛАТЫ</p>
+          <h1 class="brand-banner-title">ИИ МАСТЕРСКАЯ <em>КАРИНЫ</em></h1>
+          <p class="brand-banner-desc">
+            Меня зовут Карина. Создаю реалистичные цифровые портреты со 100% сходством — выберите формат ниже или рассчитайте стоимость заказа.
+          </p>
+          <a href="#calculator" class="editorial-cta brand-banner-cta" data-select-service="halfface">
+            <span>РАССЧИТАТЬ СТОИМОСТЬ</span>
+            <span class="cta-arrow" aria-hidden="true">→</span>
           </a>
         </div>
 
-        <aside class="hero-index" aria-label="Навигация по разделам">
-          <a href="#intro" class="index-item active" data-index-target="intro">01</a>
-          <span class="index-line" aria-hidden="true"></span>
-          <a href="#flagship" class="index-item" data-index-target="flagship">02</a>
-          <a href="#calculator" class="index-item" data-index-target="calculator">03</a>
-          <a href="#gallery" class="index-item" data-index-target="gallery">04</a>
-        </aside>
+        <div class="brand-banner-side">
+          <span class="brand-exp-pill">4 ГОДА В ИИ ФОТО</span>
+          <a href="#gallery" class="editorial-cta">
+            <span>ГАЛЕРЕЯ РАБОТ</span>
+            <span class="cta-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
       </div>
     </section>
 
     <!-- ========================================================================
-         02. ФЛАГМАНСКИЙ ПРОДУКТ: Ч/Б ПОЛОВИНКИ ЛИЦ
+         01. ФЛАГМАНСКИЙ ПРОДУКТ: Ч/Б ПОЛОВИНКИ ЛИЦ
          ======================================================================== -->
-    <section id="flagship" class="flagship-section" data-section-index="02">
+    <section id="flagship" class="flagship-section" data-section-index="01">
 
       <!-- Band A: Flagship Editorial Feature -->
       <div class="flagship-feature">
         <div class="hero-content">
-          <span class="section-kicker">02 / ФЛАГМАН • 300 ₽ / ЦИФРОВОЕ ФОТО</span>
+          <span class="section-kicker">01 / ФЛАГМАН • 300 ₽ / ЦИФРОВОЕ ФОТО</span>
           <h2 class="flagship-headline">
             <span class="headline-row">ПОЛОВИНКИ</span>
             <span class="headline-row"><em>Ч/Б</em> ГАЛЕРЕЯ</span>
@@ -225,15 +209,15 @@
     </section>
 
     <!-- ========================================================================
-         03. КАЛЬКУЛЯТОР СТОИМОСТИ
+         02. КАЛЬКУЛЯТОР СТОИМОСТИ И МГНОВЕННЫЙ ЗАКАЗ
          ======================================================================== -->
-    <section id="calculator" class="calculator-section" data-section-index="03">
+    <section id="calculator" class="calculator-section" data-section-index="02">
       <div class="calc-split">
 
         <!-- Left Column: Service Selection -->
         <div class="calc-left">
           <div class="section-heading-block">
-            <span class="section-kicker">03 / КАЛЬКУЛЯТОР</span>
+            <span class="section-kicker">02 / КАЛЬКУЛЯТОР</span>
             <h2 class="section-title">РАСЧЁТ <em>СТОИМОСТИ</em></h2>
           </div>
 
@@ -323,15 +307,15 @@
                 <span class="receipt-label">Расчёт</span>
                 <span id="receiptDetails" class="receipt-value">5 чел./питомец × 300 ₽</span>
               </div>
-              <div class="receipt-item">
+              <div class="receipt-item receipt-item-extra">
                 <span class="receipt-label">Формат</span>
                 <strong class="receipt-value">Цифровой файл (без рамок)</strong>
               </div>
-              <div class="receipt-item">
+              <div class="receipt-item receipt-item-extra">
                 <span class="receipt-label">Сходство</span>
                 <strong class="receipt-value">100% без искажений</strong>
               </div>
-              <div class="receipt-item">
+              <div class="receipt-item receipt-item-extra">
                 <span class="receipt-label">Предоплата</span>
                 <strong class="receipt-value">0 ₽ (после согласования)</strong>
               </div>
@@ -365,14 +349,14 @@
     </section>
 
     <!-- ========================================================================
-         04. ГАЛЕРЕЯ РАБОТ
+         03. ГАЛЕРЕЯ РАБОТ
          ======================================================================== -->
-    <section id="gallery" class="gallery-section" data-section-index="04">
+    <section id="gallery" class="gallery-section" data-section-index="03">
       <div class="gallery-container">
 
         <div class="gallery-header">
           <div class="section-heading-block">
-            <span class="section-kicker">04 / ГАЛЕРЕЯ</span>
+            <span class="section-kicker">03 / ГАЛЕРЕЯ</span>
             <h2 class="section-title">ИЗБРАННЫЕ <em>РАБОТЫ</em></h2>
           </div>
 
@@ -500,7 +484,6 @@
       <div class="footer-copy">© 2026 ИИ МАСТЕРСКАЯ КАРИНЫ</div>
 
       <nav class="footer-links" aria-label="Ссылки в подвале">
-        <a href="#intro">О мастере</a>
         <a href="#flagship">Флагман</a>
         <a href="#calculator">Калькулятор</a>
         <a href="#gallery">Галерея</a>
@@ -521,14 +504,7 @@
 
   <!-- Нижняя панель навигации в стиле мобильного приложения -->
   <nav class="mobile-app-nav" aria-label="Мобильная навигация">
-    <a href="#intro" class="mobile-tab active" data-index-target="intro">
-      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-        <circle cx="12" cy="8" r="4"></circle>
-        <path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"></path>
-      </svg>
-      <span>Мастер</span>
-    </a>
-    <a href="#flagship" class="mobile-tab" data-index-target="flagship">
+    <a href="#flagship" class="mobile-tab active" data-index-target="flagship">
       <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
         <rect x="3" y="3" width="8" height="8"></rect>
         <rect x="13" y="3" width="8" height="8"></rect>
@@ -556,6 +532,12 @@
         <path d="M21 16l-5-5-4 4-3-3-6 6"></path>
       </svg>
       <span>Галерея</span>
+    </a>
+    <a href="https://t.me/sakar1na" target="_blank" rel="noopener" class="mobile-tab mobile-tab-cta">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M21 3L3 10.5l6.5 2.5L18 7l-6 7.5L19 21l2-18z"></path>
+      </svg>
+      <span>Написать</span>
     </a>
   </nav>
 
