@@ -7,9 +7,28 @@
 document.addEventListener('DOMContentLoaded', () => {
 
     // --- РЕЗЕРВНЫЙ ПОИСК ПУТИ ДЛЯ ИЗОБРАЖЕНИЙ ---
+    const BRAND_PORTRAIT_FALLBACKS = [
+        'karina_site/images/karina_brand_portrait.png',
+        'images/karina_brand_portrait.png',
+        'karina_site/images/karina_brand_portrait.jpg',
+        'images/karina_brand_portrait.jpg'
+    ];
+
     function applyImageFallback(img) {
-        if (!img || img.id === 'lightboxImg' || img.dataset.fallbackApplied) return;
+        if (!img || img.id === 'lightboxImg') return;
         const rawSrc = img.getAttribute('src') || '';
+
+        if (rawSrc.includes('karina_brand_portrait')) {
+            const step = Number(img.dataset.brandFallbackStep || 0);
+            const candidates = BRAND_PORTRAIT_FALLBACKS.filter(p => p !== rawSrc);
+            if (step < candidates.length) {
+                img.dataset.brandFallbackStep = String(step + 1);
+                img.setAttribute('src', candidates[step]);
+            }
+            return;
+        }
+
+        if (img.dataset.fallbackApplied) return;
         let altSrc = '';
         if (rawSrc.startsWith('images/')) {
             altSrc = 'karina_site/' + rawSrc;
